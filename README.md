@@ -16,6 +16,11 @@ nifty_option_chain/
 │   └── summary.csv                 # Expiry cycle summary metadata
 ├── reports/
 │   └── quant_analysis_report.html  # Interactive Plotly quantitative analysis dashboard
+├── banknifty_option_chain/         # BANKNIFTY option chain dataset (FY 2019-20 to FY 2026-27)
+│   ├── README.md
+│   ├── readme/README.md
+│   ├── summary.csv
+│   └── FY_2019-20/ ... FY_2026-27/
 ├── requirements.txt
 └── .gitignore
 ```
