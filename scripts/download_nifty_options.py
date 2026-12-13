@@ -706,8 +706,9 @@ def process_data_for_dates(start_date, end_date, label, session, progress):
             progress.setdefault("downloaded", []).append(date_str)
             new_downloads += 1
         else:
-            downloaded_set.add(date_str)
-            progress.setdefault("downloaded", []).append(date_str)
+            logging.warning(f"No NIFTY option rows extracted for {date_str}; marking failed.")
+            progress.setdefault("failed", []).append(date_str)
+            failed += 1
         
         if new_downloads > 0 and new_downloads % COOLDOWN_AFTER == 0:
             cd_time = random.uniform(*COOLDOWN_TIME)
