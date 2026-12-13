@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Generated caches & runtime logs
+data/_cache_*.parquet
+*.log
+temp_reorg_csvs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
